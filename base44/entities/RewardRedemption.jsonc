@@ -1,0 +1,30 @@
+{
+    "name": "RewardRedemption",
+    "type": "object",
+    "properties": {
+        "employee_id": {
+            "type": "string"
+        },
+        "employee_name": {
+            "type": "string"
+        },
+        "reward_id": {
+            "type": "string"
+        },
+        "reward_title": {
+            "type": "string"
+        },
+        "xp_spent": {
+            "type": "number",
+            "default": 0
+        },
+        "redeemed_at": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "employee_id",
+        "reward_id",
+        "xp_spent"
+    ]
+}

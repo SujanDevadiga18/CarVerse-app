@@ -1,0 +1,23 @@
+{
+    "name": "User",
+    "type": "object",
+    "properties": {
+        "email": {
+            "type": "string"
+        },
+        "password_hash": {
+            "type": "string"
+        },
+        "full_name": {
+            "type": "string"
+        },
+        "role": {
+            "type": "string",
+            "enum": ["employee", "branch", "admin"],
+            "default": "employee"
+        }
+    },
+    "required": [
+        "email"
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "name": "Deal",
+    "type": "object",
+    "properties": {
+        "deal_key": {
+            "type": "string",
+            "description": "Unique deal key"
+        },
+        "enquiry_no": {
+            "type": "string"
+        },
+        "loc_code": {
+            "type": "string"
+        },
+        "trust_score": {
+            "type": "number",
+            "default": 100
+        },
+        "n_escalations": {
+            "type": "number",
+            "default": 0
+        },
+        "n_cancellations": {
+            "type": "number",
+            "default": 0
+        },
+        "n_deleted": {
+            "type": "number",
+            "default": 0
+        },
+        "completeness": {
+            "type": "number",
+            "default": 0
+        },
+        "has_invoice": {
+            "type": "boolean",
+            "default": false
+        },
+        "has_dispatch": {
+            "type": "boolean",
+            "default": false
+        },
+        "status": {
+            "type": "string",
+            "enum": ["ENQUIRY", "DOCUMENTS", "BOOKED", "FINANCE", "INVOICE", "DELIVERED"],
+            "default": "ENQUIRY"
+        },
+        "primary_advisor": {
+            "type": "string"
+        },
+        "ai_risk_score": {
+            "type": "number",
+            "default": 0
+        },
+        "ai_risk_label": {
+            "type": "string",
+            "enum": ["LOW", "MEDIUM", "HIGH"],
+            "default": "LOW"
+        }
+    },
+    "required": [
+        "deal_key"
+    ]
+}

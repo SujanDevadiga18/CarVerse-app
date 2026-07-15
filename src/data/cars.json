@@ -1,0 +1,104 @@
+{
+  "INR": [
+    { "model": "Swift", "variant": "ZXI+", "color": "Midnight Black", "price": 939000, "stock": 3 },
+    { "model": "Baleno", "variant": "ALPHA", "color": "Nexa Blue", "price": 1015000, "stock": 4 },
+    { "model": "Brezza", "variant": "ZXI+", "color": "Polar White", "price": 1359000, "stock": 2 },
+    { "model": "WagonR", "variant": "ZXI+", "color": "Silky Silver", "price": 719000, "stock": 5 },
+    { "model": "Fronx", "variant": "ALPHA Turbo", "color": "Earthen Brown", "price": 1319000, "stock": 1 },
+    { "model": "Grand Vitara", "variant": "ALPHA Hybrid", "color": "Grandeur Grey", "price": 2100000, "stock": 1 },
+    { "model": "Ertiga", "variant": "ZXI+", "color": "Auburn Red", "price": 1259000, "stock": 2 },
+    { "model": "Alto K10", "variant": "VXI+", "color": "Sizzling Orange", "price": 469000, "stock": 6 }
+  ],
+  "HSR": [
+    { "model": "Baleno", "variant": "ALPHA", "color": "Nexa Blue", "price": 1015000, "stock": 5 },
+    { "model": "Fronx", "variant": "ALPHA Turbo", "color": "Pearl Arctic White", "price": 1319000, "stock": 3 },
+    { "model": "Grand Vitara", "variant": "ZETA+", "color": "Midnight Black", "price": 1850000, "stock": 2 },
+    { "model": "Jimny", "variant": "ZETA", "color": "Kinetic Yellow", "price": 1699000, "stock": 2 },
+    { "model": "Swift", "variant": "VXI+", "color": "Lucent Orange", "price": 879000, "stock": 4 },
+    { "model": "Ignis", "variant": "ALPHA", "color": "Silky Silver", "price": 799000, "stock": 3 }
+  ],
+  "WFR": [
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 7 },
+    { "model": "Swift", "variant": "ZXI+", "color": "Pearl Arctic White", "price": 939000, "stock": 4 },
+    { "model": "Celerio", "variant": "ZXI", "color": "Midnight Black", "price": 679000, "stock": 3 },
+    { "model": "Alto K10", "variant": "VXI", "color": "Sizzling Orange", "price": 469000, "stock": 8 },
+    { "model": "Brezza", "variant": "VXI", "color": "Auburn Red", "price": 1199000, "stock": 3 },
+    { "model": "Ertiga", "variant": "VXI", "color": "Silky Silver", "price": 1099000, "stock": 2 },
+    { "model": "S-Presso", "variant": "VXI+", "color": "Sizzling Orange", "price": 579000, "stock": 5 }
+  ],
+  "IDR": [
+    { "model": "Swift", "variant": "ZXI", "color": "Midnight Black", "price": 879000, "stock": 3 },
+    { "model": "Baleno", "variant": "ZETA", "color": "Silky Silver", "price": 915000, "stock": 2 },
+    { "model": "WagonR", "variant": "LXI", "color": "Polar White", "price": 659000, "stock": 4 },
+    { "model": "Fronx", "variant": "DELTA+", "color": "Earthen Brown", "price": 1119000, "stock": 2 },
+    { "model": "Brezza", "variant": "VXI", "color": "Grandeur Grey", "price": 1199000, "stock": 1 },
+    { "model": "Alto K10", "variant": "LXI", "color": "Serene Blue", "price": 429000, "stock": 6 }
+  ],
+  "YLS": [
+    { "model": "Alto K10", "variant": "VXI+", "color": "Sizzling Orange", "price": 469000, "stock": 10 },
+    { "model": "S-Presso", "variant": "STD", "color": "Solid White", "price": 549000, "stock": 6 },
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 5 },
+    { "model": "Celerio", "variant": "ZXI+", "color": "Midnight Black", "price": 679000, "stock": 3 },
+    { "model": "Swift", "variant": "ZXI", "color": "Pearl Arctic White", "price": 879000, "stock": 2 },
+    { "model": "Brezza", "variant": "LXI", "color": "Grandeur Grey", "price": 1099000, "stock": 1 }
+  ],
+  "YSH": [
+    { "model": "Swift", "variant": "ZXI+", "color": "Midnight Black", "price": 939000, "stock": 4 },
+    { "model": "Baleno", "variant": "ALPHA", "color": "Nexa Blue", "price": 1015000, "stock": 3 },
+    { "model": "Brezza", "variant": "ZXI+", "color": "Polar White", "price": 1359000, "stock": 2 },
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 5 },
+    { "model": "Fronx", "variant": "ALPHA Turbo", "color": "Earthen Brown", "price": 1319000, "stock": 2 },
+    { "model": "Grand Vitara", "variant": "ALPHA", "color": "Grandeur Grey", "price": 2100000, "stock": 1 },
+    { "model": "Alto K10", "variant": "VXI", "color": "Sizzling Orange", "price": 469000, "stock": 6 }
+  ],
+  "VRT": [
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 4 },
+    { "model": "Swift", "variant": "VXI+", "color": "Lucent Orange", "price": 879000, "stock": 3 },
+    { "model": "Alto K10", "variant": "VXI", "color": "Polar White", "price": 469000, "stock": 7 },
+    { "model": "Baleno", "variant": "DELTA", "color": "Midnight Black", "price": 875000, "stock": 2 },
+    { "model": "S-Presso", "variant": "VXI+", "color": "Sizzling Orange", "price": 579000, "stock": 4 },
+    { "model": "Celerio", "variant": "ZXI", "color": "Auburn Red", "price": 679000, "stock": 3 }
+  ],
+  "NGR": [
+    { "model": "Swift", "variant": "ZXI", "color": "Pearl Arctic White", "price": 879000, "stock": 2 },
+    { "model": "Brezza", "variant": "ZXI", "color": "Grandeur Grey", "price": 1279000, "stock": 2 },
+    { "model": "Ertiga", "variant": "ZXI+", "color": "Auburn Red", "price": 1259000, "stock": 1 },
+    { "model": "WagonR", "variant": "ZXI+", "color": "Silky Silver", "price": 749000, "stock": 5 },
+    { "model": "Alto K10", "variant": "VXI+", "color": "Sizzling Orange", "price": 469000, "stock": 9 },
+    { "model": "Grand Vitara", "variant": "ZETA+", "color": "Midnight Black", "price": 1850000, "stock": 1 }
+  ],
+  "BGA": [
+    { "model": "Swift", "variant": "ZXI+", "color": "Auburn Red", "price": 939000, "stock": 3 },
+    { "model": "Baleno", "variant": "ALPHA", "color": "Nexa Blue", "price": 1015000, "stock": 2 },
+    { "model": "Fronx", "variant": "ALPHA Turbo", "color": "Earthen Brown", "price": 1319000, "stock": 2 },
+    { "model": "Brezza", "variant": "ZXI+", "color": "Polar White", "price": 1359000, "stock": 1 },
+    { "model": "Alto K10", "variant": "VXI", "color": "Sizzling Orange", "price": 469000, "stock": 5 },
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 4 },
+    { "model": "Grand Vitara", "variant": "ALPHA Hybrid", "color": "Grandeur Grey", "price": 2100000, "stock": 1 },
+    { "model": "Jimny", "variant": "ZETA", "color": "Kinetic Yellow", "price": 1699000, "stock": 1 }
+  ],
+  "BSF": [
+    { "model": "Alto K10", "variant": "LXI", "color": "Sizzling Orange", "price": 429000, "stock": 8 },
+    { "model": "WagonR", "variant": "LXI", "color": "Polar White", "price": 659000, "stock": 6 },
+    { "model": "Celerio", "variant": "VXI", "color": "Midnight Black", "price": 619000, "stock": 4 },
+    { "model": "Swift", "variant": "VXI", "color": "Silky Silver", "price": 819000, "stock": 3 },
+    { "model": "S-Presso", "variant": "VXI", "color": "Sizzling Orange", "price": 549000, "stock": 5 },
+    { "model": "Ignis", "variant": "ZETA", "color": "Pearl Arctic White", "price": 799000, "stock": 2 }
+  ],
+  "KAS": [
+    { "model": "WagonR", "variant": "ZXI", "color": "Silky Silver", "price": 719000, "stock": 3 },
+    { "model": "Alto K10", "variant": "VXI", "color": "Sizzling Orange", "price": 469000, "stock": 5 },
+    { "model": "Swift", "variant": "ZXI", "color": "Midnight Black", "price": 879000, "stock": 2 },
+    { "model": "Brezza", "variant": "VXI", "color": "Auburn Red", "price": 1199000, "stock": 1 },
+    { "model": "Ertiga", "variant": "VXI", "color": "Serene Blue", "price": 1099000, "stock": 2 },
+    { "model": "Celerio", "variant": "ZXI", "color": "Pearl Arctic White", "price": 679000, "stock": 4 }
+  ],
+  "KOT": [
+    { "model": "Alto K10", "variant": "VXI+", "color": "Sizzling Orange", "price": 469000, "stock": 7 },
+    { "model": "S-Presso", "variant": "VXI+", "color": "Lucent Orange", "price": 579000, "stock": 4 },
+    { "model": "WagonR", "variant": "ZXI", "color": "Midnight Black", "price": 719000, "stock": 3 },
+    { "model": "Swift", "variant": "VXI+", "color": "Pearl Arctic White", "price": 879000, "stock": 2 },
+    { "model": "Baleno", "variant": "DELTA+", "color": "Silky Silver", "price": 895000, "stock": 2 },
+    { "model": "Ignis", "variant": "ZETA", "color": "Auburn Red", "price": 799000, "stock": 1 }
+  ]
+}

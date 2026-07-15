@@ -1,0 +1,52 @@
+{
+    "name": "Branch",
+    "type": "object",
+    "properties": {
+        "branch_code": {
+            "type": "string",
+            "description": "Unique branch code"
+        },
+        "branch_name": {
+            "type": "string"
+        },
+        "city": {
+            "type": "string"
+        },
+        "state": {
+            "type": "string"
+        },
+        "address": {
+            "type": "string"
+        },
+        "manager_name": {
+            "type": "string"
+        },
+        "total_employees": {
+            "type": "number",
+            "default": 0
+        },
+        "total_xp": {
+            "type": "number",
+            "default": 0
+        },
+        "branch_rank": {
+            "type": "number"
+        },
+        "login_pin": {
+            "type": "string",
+            "description": "Branch login PIN"
+        },
+        "status": {
+            "type": "string",
+            "enum": [
+                "active",
+                "inactive"
+            ],
+            "default": "active"
+        }
+    },
+    "required": [
+        "branch_code",
+        "branch_name"
+    ]
+}

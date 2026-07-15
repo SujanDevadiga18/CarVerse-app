@@ -1,0 +1,59 @@
+{
+    "name": "Employee",
+    "type": "object",
+    "properties": {
+        "emp_id": {
+            "type": "string",
+            "description": "Unique employee ID"
+        },
+        "name": {
+            "type": "string"
+        },
+        "username": {
+            "type": "string"
+        },
+        "loc_code": {
+            "type": "string",
+            "description": "Branch code of the employee"
+        },
+        "designation": {
+            "type": "string"
+        },
+        "department": {
+            "type": "string"
+        },
+        "password_hash": {
+            "type": "string"
+        },
+        "total_xp": {
+            "type": "number",
+            "default": 0
+        },
+        "level": {
+            "type": "number",
+            "default": 0
+        },
+        "deals_touched": {
+            "type": "number",
+            "default": 0
+        },
+        "referral_code": {
+            "type": "string"
+        },
+        "referred_by": {
+            "type": "string"
+        },
+        "streak": {
+            "type": "number",
+            "default": 0
+        },
+        "last_login_date": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "emp_id",
+        "name",
+        "username"
+    ]
+}

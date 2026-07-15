@@ -1,0 +1,42 @@
+{
+    "name": "Reward",
+    "type": "object",
+    "properties": {
+        "title": {
+            "type": "string"
+        },
+        "description": {
+            "type": "string"
+        },
+        "xp_cost": {
+            "type": "number",
+            "default": 0
+        },
+        "is_featured": {
+            "type": "boolean",
+            "default": false
+        },
+        "image_url": {
+            "type": "string"
+        },
+        "tier_required": {
+            "type": "string",
+            "enum": ["bronze", "silver", "gold", "platinum", "diamond"],
+            "default": "bronze"
+        },
+        "category": {
+            "type": "string",
+            "enum": ["merchandise", "experience", "voucher", "badge", "exclusive"],
+            "default": "merchandise"
+        },
+        "status": {
+            "type": "string",
+            "enum": ["active", "inactive"],
+            "default": "active"
+        }
+    },
+    "required": [
+        "title",
+        "xp_cost"
+    ]
+}

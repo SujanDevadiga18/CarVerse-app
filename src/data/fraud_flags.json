@@ -1,0 +1,3034 @@
+[
+  {
+    "id": 1,
+    "deal_key": "ENQ25002868@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 2,
+    "deal_key": "ENQ25004560@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 3,
+    "deal_key": "ENQ25004665@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 4,
+    "deal_key": "ENQ25006428@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 5,
+    "deal_key": "ENQ25007947@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 6,
+    "deal_key": "ENQ25009369@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 7,
+    "deal_key": "ENQ25009638@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 8,
+    "deal_key": "ENQ25009688@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 9,
+    "deal_key": "ENQ25010912@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 10,
+    "deal_key": "ENQ25020149@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 11,
+    "deal_key": "ENQ25020556@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 12,
+    "deal_key": "ENQ25020563@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 13,
+    "deal_key": "ENQ25020736@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 14,
+    "deal_key": "ENQ25020958@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 15,
+    "deal_key": "ENQ25021064@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 16,
+    "deal_key": "ENQ25021246@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 17,
+    "deal_key": "ENQ26000001@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 18,
+    "deal_key": "ENQ26000011@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 19,
+    "deal_key": "ENQ26000012@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 20,
+    "deal_key": "ENQ26000012@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 21,
+    "deal_key": "ENQ26000014@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 22,
+    "deal_key": "ENQ26000028@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 23,
+    "deal_key": "ENQ26000081@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 24,
+    "deal_key": "ENQ26000106@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "15 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 25,
+    "deal_key": "ENQ26000111@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 26,
+    "deal_key": "ENQ26000117@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 27,
+    "deal_key": "ENQ26000148@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 28,
+    "deal_key": "ENQ26000156@OGT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 29,
+    "deal_key": "ENQ26000179@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 30,
+    "deal_key": "ENQ26000194@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 31,
+    "deal_key": "ENQ26000196@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 32,
+    "deal_key": "ENQ26000197@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 33,
+    "deal_key": "ENQ26000201@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 34,
+    "deal_key": "ENQ26000202@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 35,
+    "deal_key": "ENQ26000206@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 36,
+    "deal_key": "ENQ26000206@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 37,
+    "deal_key": "ENQ26000212@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 38,
+    "deal_key": "ENQ26000225@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 39,
+    "deal_key": "ENQ26000229@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 40,
+    "deal_key": "ENQ26000248@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 41,
+    "deal_key": "ENQ26000259@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 42,
+    "deal_key": "ENQ26000263@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 43,
+    "deal_key": "ENQ26000271@CBL",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 44,
+    "deal_key": "ENQ26000288@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 45,
+    "deal_key": "ENQ26000291@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 46,
+    "deal_key": "ENQ26000307@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 47,
+    "deal_key": "ENQ26000308@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "19 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 48,
+    "deal_key": "ENQ26000312@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 49,
+    "deal_key": "ENQ26000327@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 50,
+    "deal_key": "ENQ26000342@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 51,
+    "deal_key": "ENQ26000347@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 52,
+    "deal_key": "ENQ26000351@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 53,
+    "deal_key": "ENQ26000352@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 54,
+    "deal_key": "ENQ26000358@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 55,
+    "deal_key": "ENQ26000359@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 56,
+    "deal_key": "ENQ26000360@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 57,
+    "deal_key": "ENQ26000365@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 58,
+    "deal_key": "ENQ26000365@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 59,
+    "deal_key": "ENQ26000369@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 60,
+    "deal_key": "ENQ26000375@KAY",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "17 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 61,
+    "deal_key": "ENQ26000376@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 62,
+    "deal_key": "ENQ26000398@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "15 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 63,
+    "deal_key": "ENQ26000413@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 64,
+    "deal_key": "ENQ26000456@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 65,
+    "deal_key": "ENQ26000489@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 66,
+    "deal_key": "ENQ26000497@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 67,
+    "deal_key": "ENQ26000513@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 68,
+    "deal_key": "ENQ26000518@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 69,
+    "deal_key": "ENQ26000532@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 70,
+    "deal_key": "ENQ26000533@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 71,
+    "deal_key": "ENQ26000536@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 72,
+    "deal_key": "ENQ26000539@DVI",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 73,
+    "deal_key": "ENQ26000555@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 74,
+    "deal_key": "ENQ26000562@KGC",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 75,
+    "deal_key": "ENQ26000567@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 76,
+    "deal_key": "ENQ26000587@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 77,
+    "deal_key": "ENQ26000590@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 78,
+    "deal_key": "ENQ26000605@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 79,
+    "deal_key": "ENQ26000611@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 80,
+    "deal_key": "ENQ26000617@IDR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 81,
+    "deal_key": "ENQ26000617@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 82,
+    "deal_key": "ENQ26000622@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 83,
+    "deal_key": "ENQ26000624@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "26 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 84,
+    "deal_key": "ENQ26000646@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 85,
+    "deal_key": "ENQ26000658@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 86,
+    "deal_key": "ENQ26000663@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 87,
+    "deal_key": "ENQ26000664@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "22 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 88,
+    "deal_key": "ENQ26000667@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 89,
+    "deal_key": "ENQ26000668@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 90,
+    "deal_key": "ENQ26000676@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 91,
+    "deal_key": "ENQ26000689@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 92,
+    "deal_key": "ENQ26000694@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "29 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 93,
+    "deal_key": "ENQ26000708@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 94,
+    "deal_key": "ENQ26000718@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 95,
+    "deal_key": "ENQ26000723@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 96,
+    "deal_key": "ENQ26000729@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 97,
+    "deal_key": "ENQ26000738@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 98,
+    "deal_key": "ENQ26000760@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 99,
+    "deal_key": "ENQ26000786@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "27 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 100,
+    "deal_key": "ENQ26000821@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 101,
+    "deal_key": "ENQ26000864@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 102,
+    "deal_key": "ENQ26000866@CKB",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 103,
+    "deal_key": "ENQ26000916@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 104,
+    "deal_key": "ENQ26000919@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 105,
+    "deal_key": "ENQ26000933@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 106,
+    "deal_key": "ENQ26000937@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "15 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 107,
+    "deal_key": "ENQ26000938@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 108,
+    "deal_key": "ENQ26000967@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 109,
+    "deal_key": "ENQ26000986@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 110,
+    "deal_key": "ENQ26000991@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 111,
+    "deal_key": "ENQ26000991@KOT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 112,
+    "deal_key": "ENQ26000992@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 113,
+    "deal_key": "ENQ26000996@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 114,
+    "deal_key": "ENQ26001005@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 115,
+    "deal_key": "ENQ26001008@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 116,
+    "deal_key": "ENQ26001010@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 117,
+    "deal_key": "ENQ26001017@KOT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 118,
+    "deal_key": "ENQ26001032@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 119,
+    "deal_key": "ENQ26001035@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "17 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 120,
+    "deal_key": "ENQ26001044@KAS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 121,
+    "deal_key": "ENQ26001056@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 122,
+    "deal_key": "ENQ26001072@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "19 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 123,
+    "deal_key": "ENQ26001074@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "19 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 124,
+    "deal_key": "ENQ26001076@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "19 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 125,
+    "deal_key": "ENQ26001077@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 126,
+    "deal_key": "ENQ26001079@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 127,
+    "deal_key": "ENQ26001092@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 128,
+    "deal_key": "ENQ26001105@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 129,
+    "deal_key": "ENQ26001118@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 130,
+    "deal_key": "ENQ26001122@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 131,
+    "deal_key": "ENQ26001126@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 132,
+    "deal_key": "ENQ26001128@KOT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 133,
+    "deal_key": "ENQ26001139@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 134,
+    "deal_key": "ENQ26001142@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 135,
+    "deal_key": "ENQ26001149@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 136,
+    "deal_key": "ENQ26001166@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 137,
+    "deal_key": "ENQ26001169@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 138,
+    "deal_key": "ENQ26001177@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 139,
+    "deal_key": "ENQ26001184@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 140,
+    "deal_key": "ENQ26001187@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 141,
+    "deal_key": "ENQ26001194@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 142,
+    "deal_key": "ENQ26001203@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 143,
+    "deal_key": "ENQ26001220@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 144,
+    "deal_key": "ENQ26001261@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 145,
+    "deal_key": "ENQ26001271@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 146,
+    "deal_key": "ENQ26001281@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 147,
+    "deal_key": "ENQ26001284@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 148,
+    "deal_key": "ENQ26001294@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 149,
+    "deal_key": "ENQ26001295@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 150,
+    "deal_key": "ENQ26001302@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 151,
+    "deal_key": "ENQ26001309@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 152,
+    "deal_key": "ENQ26001310@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 153,
+    "deal_key": "ENQ26001312@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 154,
+    "deal_key": "ENQ26001317@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 155,
+    "deal_key": "ENQ26001333@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 156,
+    "deal_key": "ENQ26001350@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 157,
+    "deal_key": "ENQ26001354@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 158,
+    "deal_key": "ENQ26001356@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 159,
+    "deal_key": "ENQ26001376@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 160,
+    "deal_key": "ENQ26001378@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 161,
+    "deal_key": "ENQ26001399@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 162,
+    "deal_key": "ENQ26001429@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 163,
+    "deal_key": "ENQ26001433@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 164,
+    "deal_key": "ENQ26001438@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 165,
+    "deal_key": "ENQ26001445@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 166,
+    "deal_key": "ENQ26001457@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 167,
+    "deal_key": "ENQ26001463@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 168,
+    "deal_key": "ENQ26001467@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 169,
+    "deal_key": "ENQ26001472@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 170,
+    "deal_key": "ENQ26001482@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "26 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 171,
+    "deal_key": "ENQ26001509@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 172,
+    "deal_key": "ENQ26001512@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 173,
+    "deal_key": "ENQ26001514@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 174,
+    "deal_key": "ENQ26001523@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 175,
+    "deal_key": "ENQ26001539@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 176,
+    "deal_key": "ENQ26001542@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "17 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 177,
+    "deal_key": "ENQ26001562@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 178,
+    "deal_key": "ENQ26001582@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 179,
+    "deal_key": "ENQ26001628@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 180,
+    "deal_key": "ENQ26001633@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 181,
+    "deal_key": "ENQ26001639@KOT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 182,
+    "deal_key": "ENQ26001672@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 183,
+    "deal_key": "ENQ26001672@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 184,
+    "deal_key": "ENQ26001676@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 185,
+    "deal_key": "ENQ26001683@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "29 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 186,
+    "deal_key": "ENQ26001686@VRT",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 187,
+    "deal_key": "ENQ26001688@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 188,
+    "deal_key": "ENQ26001702@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "16 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 189,
+    "deal_key": "ENQ26001704@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 190,
+    "deal_key": "ENQ26001713@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 191,
+    "deal_key": "ENQ26001726@YLS",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 192,
+    "deal_key": "ENQ26001758@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 193,
+    "deal_key": "ENQ26001784@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 194,
+    "deal_key": "ENQ26001795@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 195,
+    "deal_key": "ENQ26001803@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 196,
+    "deal_key": "ENQ26001804@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 197,
+    "deal_key": "ENQ26001851@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 198,
+    "deal_key": "ENQ26001854@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 199,
+    "deal_key": "ENQ26001859@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 200,
+    "deal_key": "ENQ26001860@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 201,
+    "deal_key": "ENQ26001885@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 202,
+    "deal_key": "ENQ26001898@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 203,
+    "deal_key": "ENQ26001899@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 204,
+    "deal_key": "ENQ26001918@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 205,
+    "deal_key": "ENQ26001928@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "26 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 206,
+    "deal_key": "ENQ26001929@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 207,
+    "deal_key": "ENQ26001932@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 208,
+    "deal_key": "ENQ26001937@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 209,
+    "deal_key": "ENQ26001939@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "25 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 210,
+    "deal_key": "ENQ26001941@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 211,
+    "deal_key": "ENQ26001947@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 212,
+    "deal_key": "ENQ26001969@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "13 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 213,
+    "deal_key": "ENQ26001976@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 214,
+    "deal_key": "ENQ26002008@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 215,
+    "deal_key": "ENQ26002017@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 216,
+    "deal_key": "ENQ26002023@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 217,
+    "deal_key": "ENQ26002078@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 218,
+    "deal_key": "ENQ26002083@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 219,
+    "deal_key": "ENQ26002095@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 220,
+    "deal_key": "ENQ26002102@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 221,
+    "deal_key": "ENQ26002108@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 222,
+    "deal_key": "ENQ26002147@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 223,
+    "deal_key": "ENQ26002149@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 224,
+    "deal_key": "ENQ26002155@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "15 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 225,
+    "deal_key": "ENQ26002164@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 226,
+    "deal_key": "ENQ26002185@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "23 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 227,
+    "deal_key": "ENQ26002198@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 228,
+    "deal_key": "ENQ26002206@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 229,
+    "deal_key": "ENQ26002208@WFR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 230,
+    "deal_key": "ENQ26002232@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 231,
+    "deal_key": "ENQ26002239@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 232,
+    "deal_key": "ENQ26002255@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 233,
+    "deal_key": "ENQ26002256@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 234,
+    "deal_key": "ENQ26002257@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 235,
+    "deal_key": "ENQ26002292@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 236,
+    "deal_key": "ENQ26002335@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "21 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 237,
+    "deal_key": "ENQ26002348@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 238,
+    "deal_key": "ENQ26002363@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 239,
+    "deal_key": "ENQ26002378@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 240,
+    "deal_key": "ENQ26002394@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "26 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 241,
+    "deal_key": "ENQ26002403@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "21 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 242,
+    "deal_key": "ENQ26002428@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 243,
+    "deal_key": "ENQ26002479@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 244,
+    "deal_key": "ENQ26002505@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 245,
+    "deal_key": "ENQ26002536@BGA",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "11 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 246,
+    "deal_key": "ENQ26002555@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 247,
+    "deal_key": "ENQ26002565@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 248,
+    "deal_key": "ENQ26002565@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "9 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 249,
+    "deal_key": "ENQ26002587@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "14 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 250,
+    "deal_key": "ENQ26002601@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 251,
+    "deal_key": "ENQ26002649@NGR",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 252,
+    "deal_key": "ENQ26002652@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 253,
+    "deal_key": "ENQ26002662@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 254,
+    "deal_key": "ENQ26002743@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 255,
+    "deal_key": "ENQ26002764@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "8 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 256,
+    "deal_key": "ENQ26002960@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "10 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 257,
+    "deal_key": "ENQ26003067@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "7 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 258,
+    "deal_key": "ENQ26003190@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "12 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 259,
+    "deal_key": "ENQ26006071@BSF",
+    "type": "EXCESSIVE_DISCOUNT_ESCALATION",
+    "severity": "MEDIUM",
+    "detail": "18 discount escalations on a single deal.",
+    "flagged_user": null
+  },
+  {
+    "id": 260,
+    "deal_key": "ENQ24007894@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 261,
+    "deal_key": "ENQ25002870@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 262,
+    "deal_key": "ENQ25005323@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 263,
+    "deal_key": "ENQ25006888@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 264,
+    "deal_key": "ENQ25006890@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 265,
+    "deal_key": "ENQ25007089@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 266,
+    "deal_key": "ENQ25008333@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 267,
+    "deal_key": "ENQ25009237@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 268,
+    "deal_key": "ENQ25009431@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 269,
+    "deal_key": "ENQ25009596@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 270,
+    "deal_key": "ENQ25011118@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 271,
+    "deal_key": "ENQ25011586@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 272,
+    "deal_key": "ENQ25011656@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 273,
+    "deal_key": "ENQ25012012@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 274,
+    "deal_key": "ENQ25014358@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 275,
+    "deal_key": "ENQ26000018@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 276,
+    "deal_key": "ENQ26000041@DVI",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 277,
+    "deal_key": "ENQ26000068@BDC",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 278,
+    "deal_key": "ENQ26000068@OGT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 279,
+    "deal_key": "ENQ26000072@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 280,
+    "deal_key": "ENQ26000129@BGE",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 281,
+    "deal_key": "ENQ26000135@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 282,
+    "deal_key": "ENQ26000137@SID",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 283,
+    "deal_key": "ENQ26000146@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 284,
+    "deal_key": "ENQ26000157@HSG",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 285,
+    "deal_key": "ENQ26000175@BMZ",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 286,
+    "deal_key": "ENQ26000179@BGE",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 287,
+    "deal_key": "ENQ26000180@CBL",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 288,
+    "deal_key": "ENQ26000188@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 289,
+    "deal_key": "ENQ26000193@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 290,
+    "deal_key": "ENQ26000197@KAY",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 291,
+    "deal_key": "ENQ26000209@HSG",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 292,
+    "deal_key": "ENQ26000259@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 293,
+    "deal_key": "ENQ26000271@KAY",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 294,
+    "deal_key": "ENQ26000307@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 295,
+    "deal_key": "ENQ26000327@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 296,
+    "deal_key": "ENQ26000347@KAY",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 297,
+    "deal_key": "ENQ26000353@KGC",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 298,
+    "deal_key": "ENQ26000412@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 299,
+    "deal_key": "ENQ26000433@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 300,
+    "deal_key": "ENQ26000438@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 301,
+    "deal_key": "ENQ26000469@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 302,
+    "deal_key": "ENQ26000473@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 303,
+    "deal_key": "ENQ26000489@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 304,
+    "deal_key": "ENQ26000506@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 305,
+    "deal_key": "ENQ26000524@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 306,
+    "deal_key": "ENQ26000567@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 307,
+    "deal_key": "ENQ26000582@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 308,
+    "deal_key": "ENQ26000617@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 309,
+    "deal_key": "ENQ26000666@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 310,
+    "deal_key": "ENQ26000683@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 311,
+    "deal_key": "ENQ26000702@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 312,
+    "deal_key": "ENQ26000704@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 313,
+    "deal_key": "ENQ26000744@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 314,
+    "deal_key": "ENQ26000751@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 315,
+    "deal_key": "ENQ26000768@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 316,
+    "deal_key": "ENQ26000846@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 317,
+    "deal_key": "ENQ26000857@BSF",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 318,
+    "deal_key": "ENQ26000858@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 319,
+    "deal_key": "ENQ26000864@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 320,
+    "deal_key": "ENQ26000865@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 321,
+    "deal_key": "ENQ26000872@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 322,
+    "deal_key": "ENQ26000873@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 323,
+    "deal_key": "ENQ26000878@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 324,
+    "deal_key": "ENQ26000879@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 325,
+    "deal_key": "ENQ26000886@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 326,
+    "deal_key": "ENQ26000894@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 327,
+    "deal_key": "ENQ26000903@CKB",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 328,
+    "deal_key": "ENQ26000904@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 329,
+    "deal_key": "ENQ26000907@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 330,
+    "deal_key": "ENQ26000920@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 331,
+    "deal_key": "ENQ26000922@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 332,
+    "deal_key": "ENQ26000928@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 333,
+    "deal_key": "ENQ26000930@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 334,
+    "deal_key": "ENQ26000933@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 335,
+    "deal_key": "ENQ26000989@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 336,
+    "deal_key": "ENQ26001021@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 337,
+    "deal_key": "ENQ26001030@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 338,
+    "deal_key": "ENQ26001063@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 339,
+    "deal_key": "ENQ26001064@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 340,
+    "deal_key": "ENQ26001068@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 341,
+    "deal_key": "ENQ26001072@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 342,
+    "deal_key": "ENQ26001097@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 343,
+    "deal_key": "ENQ26001107@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 344,
+    "deal_key": "ENQ26001111@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 345,
+    "deal_key": "ENQ26001146@KAS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 346,
+    "deal_key": "ENQ26001192@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 347,
+    "deal_key": "ENQ26001214@KOT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 348,
+    "deal_key": "ENQ26001308@VRT",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 349,
+    "deal_key": "ENQ26001310@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 350,
+    "deal_key": "ENQ26001315@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 351,
+    "deal_key": "ENQ26001333@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 352,
+    "deal_key": "ENQ26001334@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 353,
+    "deal_key": "ENQ26001337@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 354,
+    "deal_key": "ENQ26001354@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 355,
+    "deal_key": "ENQ26001360@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 356,
+    "deal_key": "ENQ26001397@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 357,
+    "deal_key": "ENQ26001403@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 358,
+    "deal_key": "ENQ26001408@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 359,
+    "deal_key": "ENQ26001482@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 360,
+    "deal_key": "ENQ26001492@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 361,
+    "deal_key": "ENQ26001502@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 362,
+    "deal_key": "ENQ26001568@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 363,
+    "deal_key": "ENQ26001606@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 364,
+    "deal_key": "ENQ26001667@WFR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 365,
+    "deal_key": "ENQ26001672@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 366,
+    "deal_key": "ENQ26001709@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 367,
+    "deal_key": "ENQ26001713@YLS",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 368,
+    "deal_key": "ENQ26001732@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 369,
+    "deal_key": "ENQ26001781@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 370,
+    "deal_key": "ENQ26001852@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 371,
+    "deal_key": "ENQ26001929@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 372,
+    "deal_key": "ENQ26001954@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 373,
+    "deal_key": "ENQ26002017@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 374,
+    "deal_key": "ENQ26002064@BGA",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 375,
+    "deal_key": "ENQ26002218@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 376,
+    "deal_key": "ENQ26002261@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 377,
+    "deal_key": "ENQ26002292@NGR",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 378,
+    "deal_key": "ENQ26002394@BSF",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  },
+  {
+    "id": 379,
+    "deal_key": "ENQ26002627@BSF",
+    "type": "REPEATED_DEBIT_DELETION",
+    "severity": "MEDIUM",
+    "detail": "Multiple debit entries deleted.",
+    "flagged_user": null
+  }
+]

@@ -1,0 +1,26 @@
+{
+    "name": "XPTransaction",
+    "type": "object",
+    "properties": {
+        "employee_id": {
+            "type": "string"
+        },
+        "deal_key": {
+            "type": "string"
+        },
+        "action_type": {
+            "type": "string"
+        },
+        "xp_amount": {
+            "type": "number",
+            "default": 0
+        },
+        "timestamp": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "employee_id",
+        "xp_amount"
+    ]
+}
